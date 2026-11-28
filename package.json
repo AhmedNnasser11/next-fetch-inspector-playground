@@ -1,0 +1,23 @@
+{
+  "name": "fetch-playground",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:webpack": "node scripts/dev.mjs --webpack",
+    "mock": "node scripts/mock-api.mjs",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "next-fetch-inspector": "file:./vendor/next-fetch-inspector-0.3.1.tgz",
+    "typescript": "^5"
+  }
+}
