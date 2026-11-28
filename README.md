@@ -17,7 +17,7 @@ npm run dev          # starts the mock API on :4000 and Next.js on :3000
 
 1. Open **http://localhost:3000** and click any scenario, or **▶ Run all scenarios**.
 2. Watch the **terminal**: every server-side request, with headers, bodies, hints and cURL.
-3. Open the **dashboard** with the `?token=…` link printed in the terminal. After the first time, `http://localhost:3000/fetch-inspector` is enough.
+3. Open the **dashboard** with the private `#token=…` link printed in the terminal. The token stays in that browser tab.
 
 To try webpack instead of Turbopack: `npm run dev:webpack`.
 
@@ -58,7 +58,7 @@ curl -X DELETE localhost:3000/api/todos/2
 | `app/api/todos/…` | Route Handlers |
 | `scripts/mock-api.mjs` | Dependency-free mock API |
 
-`next-fetch-inspector` is installed from `vendor/next-fetch-inspector-0.3.1.tgz` until it's published on npm. After that: `npm i -D next-fetch-inspector`.
+`next-fetch-inspector` is installed from `vendor/next-fetch-inspector-0.4.0.tgz` until it's published on npm. After that: `npm i -D next-fetch-inspector`.
 
 ---
 
@@ -66,6 +66,6 @@ curl -X DELETE localhost:3000/api/todos/2
 
 مشروع Next.js 16 جاهز تجرب عليه [next-fetch-inspector](https://github.com/AhmedNnasser11/next-fetch-inspector).
 
-شغّله بـ `npm install` وبعدين `npm run dev`، وافتح `localhost:3000` واضغط على أي زرار. كل request هيظهر في الترمينال، وفي الـ dashboard كمان لو فتحته باللينك اللي فيه `?token=` واللي بيتطبع في الترمينال.
+شغّله بـ `npm install` وبعدين `npm run dev`، وافتح `localhost:3000` واضغط على أي زرار. كل request هيظهر في الترمينال، وفي الـ dashboard كمان لو فتحته باللينك الخاص اللي فيه `#token=` واللي بيتطبع في الترمينال.
 
 Built by [Ahmed Nasser](https://github.com/AhmedNnasser11) with Claude Opus 5.5. MIT License.
