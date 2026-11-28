@@ -58,7 +58,7 @@ curl -X DELETE localhost:3000/api/todos/2
 | `app/api/todos/…` | Route Handlers |
 | `scripts/mock-api.mjs` | Dependency-free mock API |
 
-`next-fetch-inspector` is installed from `vendor/next-fetch-inspector-0.4.0.tgz` until it's published on npm. After that: `npm i -D next-fetch-inspector`.
+Uses [`next-fetch-inspector`](https://www.npmjs.com/package/next-fetch-inspector) from npm: `npm i -D next-fetch-inspector`.
 
 ---
 
